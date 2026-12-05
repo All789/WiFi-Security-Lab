@@ -1,0 +1,6 @@
+{
+  "name": "WiFi Security Lab",
+  "description": "Mobile cybersecurity dashboard for WiFi network inspection, local password strength testing, WPA2/WPA3 security auditing, and safe educational simulations in English and Bengali.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
